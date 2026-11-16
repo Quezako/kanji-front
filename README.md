@@ -1,4 +1,5 @@
 # Kanji Memorize frontend
+Mnemonic sentences to memorize kanji. Search in English or by KUN/ON readings, kanji or radicals.
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 7.3.0.
 
